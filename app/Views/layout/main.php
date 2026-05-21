@@ -30,13 +30,6 @@
             <div class='collapse navbar-collapse' id='navMenu'>
                 <ul class='navbar-nav me-auto'>
                     <li class='nav-item'>
-                        <a class='nav-link <?= (current_url() == base_url('/')) ?
-                                                'active' : '' ?>'
-                            href='<?= base_url('/') ?>'>
-                            <i class='bi bi-house'></i> Beranda
-                        </a>
-                    </li>
-                    <li class='nav-item'>
                         <a class='nav-link <?= (uri_string() === '') ? 'active' : '' ?>'
                             href='<?= base_url('/') ?>'>
                             <i class='bi bi-house'></i> Beranda

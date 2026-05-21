@@ -1,0 +1,4 @@
+<?php
+namespace App\Controllers\Admin;
+use App\Controllers\BaseController; use App\Models\UserModel;
+class Pengguna extends BaseController{ protected $userModel; public function __construct(){ $this->userModel=new UserModel(); } public function index(){ return view("admin/pengguna",["users"=>$this->userModel->getDaftarUser()]); } public function toggle($id){ if($id==session()->get("user_id")) return redirect()->back()->with("error","Tidak bisa ubah akun sendiri"); $u=$this->userModel->find($id); $this->userModel->update($id,['aktif'=>!$u['aktif']]); return redirect()->back(); } public function role($id){ if($id==session()->get('user_id')) return redirect()->back(); $this->userModel->update($id,['role'=>$this->request->getPost('role')]); return redirect()->back(); }}

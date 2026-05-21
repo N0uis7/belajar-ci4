@@ -1,0 +1,3 @@
+<?= $this->extend("layout/main") ?>
+<?= $this->section("content") ?>
+<h3>Ganti Password</h3><form method="post" action="/akun/proses-ganti-password"><input name="password_lama" type="password" placeholder="Password Lama"><input name="password_baru" type="password" placeholder="Password Baru"><input name="konfirmasi" type="password" placeholder="Konfirmasi"><button>Simpan</button></form><?= $this->endSection() ?>
